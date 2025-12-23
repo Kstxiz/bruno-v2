@@ -1,5 +1,7 @@
 <?php
+include '../components/botao.php';
 require "auth/verifica.php";
+
 $perfil = $_SESSION['usuario']['perfil'];
 ?>
 

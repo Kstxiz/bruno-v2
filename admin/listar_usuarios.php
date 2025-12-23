@@ -26,3 +26,5 @@ $usuarios = $pdo->query("SELECT * FROM usuarios")->fetchAll();
 </tr>
 <?php endforeach; ?>
 </table>
+
+<a href="../index.php">Voltar para Home</a>

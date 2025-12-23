@@ -1,4 +1,5 @@
 <?php
+include '../components/botao.php';
 require "../auth/verifica.php";
 require "../config/db.php";
 
@@ -24,3 +25,7 @@ $usuario = $sql->fetch();
     Email: <input name="email" value="<?= $usuario['email'] ?>"><br>
     <button>Salvar</button>
 </form>
+
+<?php
+botao('Voltar para Home', '../index.php');
+?>
